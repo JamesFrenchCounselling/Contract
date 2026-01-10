@@ -1,0 +1,1031 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Online Counselling Agreement (UK) – Read & Copy</title>
+  <meta name="description" content="Mobile-friendly online counselling agreement. Read page-by-page and copy to send to your counsellor." />
+  <style>
+    :root{
+      --bg: #0b1220;
+      --card: rgba(255,255,255,.06);
+      --card2: rgba(255,255,255,.09);
+      --text: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.72);
+      --faint: rgba(255,255,255,.5);
+      --line: rgba(255,255,255,.14);
+      --accent: #7dd3fc;
+      --accent2: #a78bfa;
+      --ok: #86efac;
+      --warn: #fca5a5;
+      --shadow: 0 18px 60px rgba(0,0,0,.45);
+      --radius: 18px;
+      --radius2: 14px;
+      --pad: 18px;
+      --pad2: 14px;
+      --max: 920px;
+      --font: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+
+    * { box-sizing: border-box; }
+    body{
+      margin:0;
+      font-family: var(--font);
+      color: var(--text);
+      background:
+        radial-gradient(1000px 600px at 20% -10%, rgba(125,211,252,.22), transparent 60%),
+        radial-gradient(900px 500px at 100% 0%, rgba(167,139,250,.18), transparent 55%),
+        radial-gradient(900px 650px at 50% 110%, rgba(134,239,172,.12), transparent 60%),
+        var(--bg);
+      min-height: 100vh;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .wrap{
+      max-width: var(--max);
+      margin: 0 auto;
+      padding: 18px 14px 120px;
+    }
+
+    header{
+      display:flex;
+      gap: 14px;
+      align-items: center;
+      justify-content: space-between;
+      padding: 8px 2px 16px;
+    }
+
+    .brand{
+      display:flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .brand h1{
+      margin:0;
+      font-size: clamp(18px, 2.6vw, 22px);
+      letter-spacing: .2px;
+    }
+    .brand p{
+      margin:0;
+      color: var(--muted);
+      font-size: 13.5px;
+      line-height: 1.3;
+    }
+
+    .pill{
+      display:inline-flex;
+      align-items:center;
+      gap: 8px;
+      padding: 10px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255,255,255,.04);
+      color: var(--muted);
+      font-size: 13px;
+      white-space: nowrap;
+    }
+    .dot{
+      width: 8px; height: 8px;
+      border-radius: 99px;
+      background: var(--accent);
+      box-shadow: 0 0 0 3px rgba(125,211,252,.18);
+    }
+
+    .card{
+      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.04));
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: clip;
+    }
+
+    .cardTop{
+      padding: 18px 18px 14px;
+      border-bottom: 1px solid var(--line);
+      display:flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .progressRow{
+      display:flex;
+      align-items:center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .progressLabel{
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .bar{
+      flex: 1 1 220px;
+      height: 10px;
+      border-radius: 999px;
+      background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.10);
+      overflow:hidden;
+    }
+    .bar > i{
+      display:block;
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--accent2));
+      border-radius: 999px;
+      transition: width .25s ease;
+    }
+
+    .pageTitle{
+      margin:0;
+      font-size: clamp(18px, 3vw, 24px);
+      letter-spacing: .2px;
+    }
+    .pageHint{
+      margin:0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    .content{
+      padding: 18px;
+    }
+
+    .section h3{
+      margin: 0 0 10px;
+      font-size: 16px;
+      letter-spacing: .2px;
+    }
+    .section p, .section li{
+      color: rgba(255,255,255,.86);
+      line-height: 1.55;
+      font-size: 14.5px;
+    }
+    .section p{ margin: 0 0 12px; }
+    .section ul{
+      margin: 8px 0 0 18px;
+      padding: 0;
+    }
+    .section li{ margin: 6px 0; }
+
+    .callout{
+      border-radius: var(--radius2);
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.05);
+      padding: 12px 12px;
+      margin: 12px 0 0;
+    }
+    .callout strong{ color: var(--text); }
+    .callout p{ margin: 0; color: var(--muted); font-size: 13.5px; line-height: 1.5; }
+
+    .divider{
+      height: 1px;
+      background: var(--line);
+      margin: 14px 0;
+    }
+
+    .confirmRow{
+      display:flex;
+      gap: 10px;
+      align-items:flex-start;
+      padding: 12px 12px;
+      border-radius: var(--radius2);
+      background: rgba(255,255,255,.04);
+      border: 1px solid rgba(255,255,255,.12);
+      margin-top: 14px;
+    }
+    .confirmRow input{
+      margin-top: 2px;
+      transform: scale(1.15);
+      accent-color: var(--accent);
+    }
+    .confirmRow label{
+      cursor: pointer;
+      display:block;
+      color: var(--muted);
+      font-size: 13.5px;
+      line-height: 1.4;
+    }
+
+    .stickyNav{
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      padding: 12px 12px 14px;
+      background: linear-gradient(180deg, rgba(11,18,32,0), rgba(11,18,32,.8) 25%, rgba(11,18,32,.95));
+      backdrop-filter: blur(10px);
+    }
+    .navInner{
+      max-width: var(--max);
+      margin: 0 auto;
+      display:flex;
+      gap: 10px;
+      align-items:center;
+      justify-content: space-between;
+    }
+
+    .btn{
+      appearance: none;
+      border: 1px solid rgba(255,255,255,.18);
+      background: rgba(255,255,255,.06);
+      color: var(--text);
+      border-radius: 999px;
+      padding: 12px 14px;
+      font-weight: 650;
+      letter-spacing: .2px;
+      cursor: pointer;
+      min-width: 120px;
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      gap: 8px;
+      transition: transform .05s ease, background .2s ease, border-color .2s ease;
+      user-select:none;
+    }
+    .btn:hover{ background: rgba(255,255,255,.09); border-color: rgba(255,255,255,.24); }
+    .btn:active{ transform: translateY(1px); }
+    .btn[disabled]{
+      opacity: .5;
+      cursor: not-allowed;
+    }
+    .btn.primary{
+      background: linear-gradient(90deg, rgba(125,211,252,.22), rgba(167,139,250,.20));
+      border-color: rgba(125,211,252,.32);
+    }
+    .btn.primary:hover{ border-color: rgba(125,211,252,.55); }
+
+    .navText{
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.3;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    @media (min-width: 720px){
+      .grid.two{ grid-template-columns: 1fr 1fr; }
+    }
+
+    .field{
+      display:flex;
+      flex-direction: column;
+      gap: 7px;
+      padding: 12px;
+      border-radius: var(--radius2);
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(255,255,255,.04);
+    }
+    .field label{
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .field input, .field textarea, .field select{
+      width: 100%;
+      padding: 12px 12px;
+      border-radius: 12px;
+      border: 1px solid rgba(255,255,255,.16);
+      background: rgba(0,0,0,.18);
+      color: var(--text);
+      outline: none;
+      font-size: 15px;
+    }
+    .field textarea{ min-height: 92px; resize: vertical; }
+
+    .help{
+      font-size: 12.5px;
+      color: var(--faint);
+      line-height: 1.35;
+    }
+
+    .statusLine{
+      display:flex;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: var(--radius2);
+      border: 1px dashed rgba(255,255,255,.16);
+      background: rgba(255,255,255,.03);
+    }
+    .statusLine b{ color: var(--text); }
+    .badge{
+      display:inline-flex;
+      align-items:center;
+      gap: 7px;
+      border-radius: 999px;
+      padding: 8px 10px;
+      border: 1px solid rgba(255,255,255,.14);
+      background: rgba(255,255,255,.04);
+      color: var(--muted);
+      font-size: 12.5px;
+      white-space: nowrap;
+    }
+    .badge.ok .dot{ background: var(--ok); box-shadow: 0 0 0 3px rgba(134,239,172,.14); }
+    .badge.warn .dot{ background: var(--warn); box-shadow: 0 0 0 3px rgba(252,165,165,.12); }
+
+    .preview{
+      margin-top: 12px;
+      padding: 12px;
+      border-radius: var(--radius2);
+      border: 1px solid rgba(255,255,255,.12);
+      background: rgba(0,0,0,.18);
+      color: rgba(255,255,255,.86);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 12.5px;
+      line-height: 1.45;
+      white-space: pre-wrap;
+      word-break: break-word;
+      max-height: 360px;
+      overflow:auto;
+    }
+
+    .toast{
+      position: fixed;
+      left: 50%;
+      transform: translateX(-50%);
+      bottom: 86px;
+      padding: 12px 14px;
+      border-radius: 999px;
+      background: rgba(0,0,0,.55);
+      border: 1px solid rgba(255,255,255,.16);
+      color: rgba(255,255,255,.92);
+      backdrop-filter: blur(8px);
+      box-shadow: 0 18px 60px rgba(0,0,0,.45);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .18s ease, transform .18s ease;
+    }
+    .toast.show{
+      opacity: 1;
+      transform: translateX(-50%) translateY(-4px);
+    }
+
+    /* Hide pages by default */
+    .page { display:none; }
+    .page.active { display:block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1>Online Counselling Agreement (UK)</h1>
+        <p>Read each page and confirm you’ve read it to continue. The final step is to <b>copy</b> the completed agreement to send to your counsellor.</p>
+      </div>
+      <div class="pill" aria-label="Privacy note">
+        <span class="dot" aria-hidden="true"></span>
+        <span>This page doesn’t send anything</span>
+      </div>
+    </header>
+
+    <main class="card" role="main" aria-live="polite">
+      <div class="cardTop">
+        <div class="progressRow">
+          <div class="progressLabel" id="progressLabel">Page 1 of 7</div>
+          <div class="bar" aria-hidden="true"><i id="barFill"></i></div>
+          <div class="progressLabel" id="progressShort">About me</div>
+        </div>
+        <h2 class="pageTitle" id="pageTitle">About me</h2>
+        <p class="pageHint" id="pageHint">Please read the agreement carefully. You’ll be asked to confirm you’ve read each page before continuing.</p>
+      </div>
+
+      <div class="content">
+        <!-- PAGE 1 -->
+        <section class="page active" data-page="1">
+          <div class="section">
+            <h3>About me</h3>
+            <p><b>My name is James French.</b></p>
+            <p>
+              I am an <b>Accredited Counsellor</b> with the British Association for Counselling and Psychotherapy (BACP).
+              I conduct my counselling practice within the BACP <i>Ethical Framework for Counsellors</i>, and also the
+              BACP Guidelines for Online Counselling and Psychotherapy.
+            </p>
+            <div class="callout">
+              <p>
+                Information relating to both of these documents can be found at <a href="https://www.bacp.co.uk" target="_blank" rel="noopener">www.bacp.co.uk</a>.
+              </p>
+            </div>
+
+            <div class="confirmRow">
+              <input type="checkbox" id="confirm1" />
+              <label for="confirm1"><b>I have read and understood this page</b> and I confirm I want to continue.</label>
+            </div>
+          </div>
+        </section>
+
+        <!-- PAGE 2 -->
+        <section class="page" data-page="2">
+          <div class="section">
+            <h3>What is online counselling?</h3>
+            <p>
+              Online counselling provides an opportunity to explore a personal difficulty in a confidential and supportive environment.
+              This may include expressing feelings that are painful, and which many of us experience at certain times in our lives.
+            </p>
+            <p>
+              When this happens it can be difficult to stay positive and cope with everyday life. Online counselling can provide you with
+              the opportunity to access counselling support at a time and in a place which is convenient to you and be supported in trying
+              to find a positive way forward with personal issues or concerns.
+            </p>
+
+            <div class="confirmRow">
+              <input type="checkbox" id="confirm2" />
+              <label for="confirm2"><b>I have read and understood this page</b> and I confirm I want to continue.</label>
+            </div>
+          </div>
+        </section>
+
+        <!-- PAGE 3 -->
+        <section class="page" data-page="3">
+          <div class="section">
+            <h3>What sort of issues can I contact you about?</h3>
+            <p>
+              Online counselling may be able to help with a wide range of issues, including:
+            </p>
+            <ul>
+              <li>abuse</li>
+              <li>anxiety</li>
+              <li>stress</li>
+              <li>depression</li>
+              <li>eating difficulties</li>
+              <li>loneliness</li>
+              <li>relationship problems</li>
+              <li>bereavement</li>
+              <li>self-esteem</li>
+              <li>sexual orientation</li>
+              <li>sexual abuse</li>
+              <li>discrimination</li>
+              <li>and many more</li>
+            </ul>
+            <p>
+              Not all types of issues can be resolved through online counselling and I will advise you if I consider that face-to-face counselling
+              or some other form of support might be more appropriate to your personal needs and presenting issues.
+            </p>
+
+            <div class="callout">
+              <p><strong>Age restriction:</strong> I am not able to provide online counselling to any person who is under the age of 18.</p>
+              <p class="help" style="margin-top:8px;">
+                If this applies, I can help with information on other agencies providing face-to-face counselling services or online work which is specifically directed to a younger age group.
+              </p>
+            </div>
+
+            <div class="confirmRow">
+              <input type="checkbox" id="confirm3" />
+              <label for="confirm3"><b>I have read and understood this page</b> and I confirm I want to continue.</label>
+            </div>
+          </div>
+        </section>
+
+        <!-- PAGE 4 -->
+        <section class="page" data-page="4">
+          <div class="section">
+            <h3>Confidentiality and Security</h3>
+            <p>
+              I am legally bound to make disclosure to the police authorities if a client reveals that they are at serious risk of causing harm to others.
+              In addition, if at any point during the counselling you were in need of emergency support, I may ask for your consent to contact your GP.
+            </p>
+            <p>
+              For information on BetterHelp’s confidentiality policy, please refer to the BetterHelp website.
+            </p>
+
+            <div class="confirmRow">
+              <input type="checkbox" id="confirm4" />
+              <label for="confirm4"><b>I have read and understood this page</b> and I confirm I want to continue.</label>
+            </div>
+          </div>
+        </section>
+
+        <!-- PAGE 5 -->
+        <section class="page" data-page="5">
+          <div class="section">
+            <h3>Guidelines for emergency contact</h3>
+            <p>Online counselling cannot provide an emergency service for clients.</p>
+            <p>
+              In the event of an emergency arising whilst you are engaged in online work, I will discuss with you the appropriate support that you could access during this period.
+            </p>
+            <p>
+              If you found yourself in a major crisis and were considering serious self harm it would be vital to get immediate help.
+              This could include contacting your GP, or your nearest accident and emergency service (A &amp; E).
+              You could also call the Samaritans on <b>116 123</b>.
+            </p>
+
+            <div class="divider"></div>
+
+            <h3>Governing law</h3>
+            <p>
+              This agreement shall be construed and governed in all respects in accordance with the laws of England and Wales,
+              and any dispute or differences in relation to this agreement shall be subject to the exclusive jurisdiction of the English Courts.
+            </p>
+
+            <div class="confirmRow">
+              <input type="checkbox" id="confirm5" />
+              <label for="confirm5"><b>I have read and understood this page</b> and I confirm I want to continue.</label>
+            </div>
+          </div>
+        </section>
+
+        <!-- PAGE 6 -->
+        <section class="page" data-page="6">
+          <div class="section">
+            <h3>Your details</h3>
+            <p>Please complete the information below if you would like to proceed with online counselling.</p>
+
+            <div class="grid two">
+              <div class="field">
+                <label for="fullName">Full name</label>
+                <input id="fullName" type="text" autocomplete="name" placeholder="e.g., Alex Smith" />
+                <div class="help">Required.</div>
+              </div>
+
+              <div class="field">
+                <label for="signatureName">Electronic signature (type your name)</label>
+                <input id="signatureName" type="text" autocomplete="name" placeholder="Type your name exactly" />
+                <div class="help">Required. This is your electronic signature for this agreement.</div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="gpDetails">GP’s name and address (optional)</label>
+              <textarea id="gpDetails" placeholder="GP name and practice address (only applicable where clients agree contact is relevant due to emergency situations arising)"></textarea>
+              <div class="help">Optional. Only applicable for emergency situations where you agree GP contact is relevant.</div>
+            </div>
+
+            <div class="grid two">
+              <div class="field">
+                <label for="mobile">Mobile or landline number</label>
+                <input id="mobile" type="tel" inputmode="tel" autocomplete="tel" placeholder="e.g., +1 415 555 1234 or 020 7946 0018" />
+                <div class="help">Required. Please enter a valid phone number (mobile or landline).</div>
+              </div>
+
+              <div class="field">
+                <label for="email">Email address</label>
+                <input id="email" type="email" inputmode="email" autocomplete="email" placeholder="e.g., name@example.com" />
+                <div class="help">Required.</div>
+              </div>
+            </div>
+
+            <!-- PAYMENT DETAILS (currency + amount + frequency) -->
+            <div class="grid two">
+              <div class="field">
+                <label for="currency">Currency</label>
+                <input id="currency" type="text" autocomplete="off" placeholder="e.g., GBP, USD, EUR" />
+                <div class="help">Required. Please enter the 3-letter currency code (e.g., GBP).</div>
+              </div>
+
+              <div class="field">
+                <label for="frequency">Payment frequency</label>
+                <select id="frequency">
+                  <option value="">Select…</option>
+                  <option value="weekly">Weekly</option>
+                  <option value="monthly">Monthly</option>
+                </select>
+                <div class="help">Required. Choose whether the figure is weekly or monthly.</div>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="paymentAmount">Payment figure (numbers only)</label>
+              <input id="paymentAmount" type="text" inputmode="decimal" placeholder="e.g., 50" />
+              <div class="help">Required. Enter just the number (no currency symbols or words).</div>
+            </div>
+
+            <div class="callout" style="margin-top:12px;">
+              <p>
+                You’ll get a chance to preview the exact text that will be copied on the next page.
+                <strong>The only way to complete this contract is by pressing the Copy button at the end.</strong>
+              </p>
+            </div>
+
+            <div class="confirmRow">
+              <input type="checkbox" id="confirm6" />
+              <label for="confirm6"><b>I have read and completed this page</b> and my details are accurate.</label>
+            </div>
+
+            <div class="statusLine" id="detailsStatus">
+              <div class="navText"><b>Details check:</b> <span id="detailsMsg">Please complete the required fields.</span></div>
+              <div class="badge warn" id="detailsBadge"><span class="dot" aria-hidden="true"></span><span>Not ready</span></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PAGE 7 -->
+        <section class="page" data-page="7">
+          <div class="section">
+            <h3>Copy to send</h3>
+            <p>
+              This page generates the completed agreement text (including your details). Pressing <b>Copy</b> is the <b>only</b> way to complete this contract here.
+            </p>
+
+            <div class="callout">
+              <p>
+                <strong>Important:</strong> After you press <b>Copy</b>, you must <strong>manually paste</strong> the copied agreement into an email or message and send it back to me. This page does not send anything automatically.
+              </p>
+            </div>
+
+            <div class="confirmRow">
+              <input type="checkbox" id="confirm7" />
+              <label for="confirm7"><b>I understand</b> that after pressing Copy, I must manually paste the agreement back to my counsellor (this page does not send anything).</label>
+            </div>
+
+            <div class="statusLine">
+              <div class="navText"><b>Copy readiness:</b> <span id="copyMsg">Complete all previous confirmations and required fields.</span></div>
+              <div class="badge warn" id="copyBadge"><span class="dot" aria-hidden="true"></span><span>Not ready</span></div>
+            </div>
+
+            <div class="preview" id="preview" aria-label="Agreement preview"></div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <!-- Sticky navigation -->
+  <div class="stickyNav" role="navigation" aria-label="Agreement navigation">
+    <div class="navInner">
+      <button class="btn" id="backBtn" type="button">← Back</button>
+      <div class="navText" id="navHelp">Confirm you’ve read this page to continue.</div>
+      <button class="btn primary" id="nextBtn" type="button">Continue →</button>
+      <button class="btn primary" id="copyBtn" type="button" style="display:none;">Copy agreement</button>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Copied to clipboard ✅</div>
+
+  <script>
+    (function(){
+      const totalPages = 7;
+
+      const pages = Array.from(document.querySelectorAll('.page'));
+      const progressLabel = document.getElementById('progressLabel');
+      const progressShort = document.getElementById('progressShort');
+      const pageTitle = document.getElementById('pageTitle');
+      const pageHint = document.getElementById('pageHint');
+      const barFill = document.getElementById('barFill');
+
+      const backBtn = document.getElementById('backBtn');
+      const nextBtn = document.getElementById('nextBtn');
+      const copyBtn = document.getElementById('copyBtn');
+      const navHelp = document.getElementById('navHelp');
+
+      const toast = document.getElementById('toast');
+
+      const confirmations = {
+        1: document.getElementById('confirm1'),
+        2: document.getElementById('confirm2'),
+        3: document.getElementById('confirm3'),
+        4: document.getElementById('confirm4'),
+        5: document.getElementById('confirm5'),
+        6: document.getElementById('confirm6'),
+        7: document.getElementById('confirm7'),
+      };
+
+      const titles = {
+        1: "About me",
+        2: "What is online counselling?",
+        3: "What sort of issues can I contact you about?",
+        4: "Confidentiality and Security",
+        5: "Emergency contact & governing law",
+        6: "Your details",
+        7: "Copy to send",
+      };
+
+      // Fields (page 6)
+      const fullName = document.getElementById('fullName');
+      const signatureName = document.getElementById('signatureName');
+      const gpDetails = document.getElementById('gpDetails');
+      const mobile = document.getElementById('mobile');
+      const email = document.getElementById('email');
+
+      // Payment details
+      const currency = document.getElementById('currency');
+      const frequency = document.getElementById('frequency');
+      const paymentAmount = document.getElementById('paymentAmount');
+
+      const detailsMsg = document.getElementById('detailsMsg');
+      const detailsBadge = document.getElementById('detailsBadge');
+
+      const copyMsg = document.getElementById('copyMsg');
+      const copyBadge = document.getElementById('copyBadge');
+
+      const preview = document.getElementById('preview');
+
+      let current = 1;
+
+      function isNonEmpty(v){ return (v || "").trim().length > 0; }
+      function looksLikeEmail(v){
+        v = (v || "").trim();
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+      }
+
+      // Accept international mobile OR landline numbers (lightweight & permissive)
+      function looksLikePhone(v){
+        v = (v || "").trim();
+        if(!v) return false;
+
+        // Allow common phone characters only
+        if(!/^[\d\s()+\-\.]+$/.test(v)) return false;
+
+        // Validate by digit count (E.164 max 15 digits; allow >=7 for locals/landlines)
+        const digits = v.replace(/[^\d]/g, '');
+        return digits.length >= 7 && digits.length <= 15;
+      }
+
+      function looksLikeCurrencyCode(v){
+        v = (v || "").trim().toUpperCase();
+        // 3-letter ISO code style (GBP, USD, EUR, etc.)
+        return /^[A-Z]{3}$/.test(v);
+      }
+
+      function normalizeNumberOnly(raw){
+        const v = (raw || "").trim();
+        // Keep digits, dot, comma (client may type 1,000.50 or 1000,50)
+        const cleaned = v.replace(/[^\d.,]/g, '').trim();
+        return cleaned;
+      }
+
+      function detailsReady(){
+        const amt = normalizeNumberOnly(paymentAmount.value);
+
+        const ok =
+          isNonEmpty(fullName.value) &&
+          isNonEmpty(signatureName.value) &&
+          isNonEmpty(mobile.value) &&
+          isNonEmpty(email.value) &&
+          isNonEmpty(currency.value) &&
+          isNonEmpty(frequency.value) &&
+          isNonEmpty(paymentAmount.value) &&
+          looksLikeEmail(email.value) &&
+          looksLikePhone(mobile.value) &&
+          looksLikeCurrencyCode(currency.value) &&
+          isNonEmpty(amt);
+
+        return ok;
+      }
+
+      function allReadUpTo(page){
+        for(let i=1;i<=page;i++){
+          if(!confirmations[i]?.checked) return false;
+        }
+        return true;
+      }
+
+      function setBadge(el, ok){
+        el.classList.toggle('ok', ok);
+        el.classList.toggle('warn', !ok);
+        const text = el.querySelector('span:last-child');
+        text.textContent = ok ? 'Ready' : 'Not ready';
+        const dot = el.querySelector('.dot');
+        dot.style.background = ok ? 'var(--ok)' : 'var(--warn)';
+        dot.style.boxShadow = ok ? '0 0 0 3px rgba(134,239,172,.14)' : '0 0 0 3px rgba(252,165,165,.12)';
+      }
+
+      function updateDetailsStatus(){
+        const ok = detailsReady();
+        if(ok){
+          detailsMsg.textContent = "All required fields look complete.";
+        } else {
+          const bits = [];
+
+          if(!isNonEmpty(fullName.value)) bits.push("full name");
+          if(!isNonEmpty(signatureName.value)) bits.push("electronic signature");
+
+          if(!isNonEmpty(mobile.value)) bits.push("phone number");
+          else if(!looksLikePhone(mobile.value)) bits.push("valid phone number");
+
+          if(!isNonEmpty(email.value)) bits.push("email address");
+          else if(!looksLikeEmail(email.value)) bits.push("valid email");
+
+          if(!isNonEmpty(currency.value)) bits.push("currency");
+          else if(!looksLikeCurrencyCode(currency.value)) bits.push("3-letter currency code (e.g., GBP)");
+
+          if(!isNonEmpty(frequency.value)) bits.push("payment frequency");
+
+          if(!isNonEmpty(paymentAmount.value)) bits.push("payment figure");
+          else if(!isNonEmpty(normalizeNumberOnly(paymentAmount.value))) bits.push("payment figure (numbers only)");
+
+          detailsMsg.textContent = bits.length ? ("Please check: " + bits.join(", ") + ".") : "Please complete the required fields.";
+        }
+        setBadge(detailsBadge, ok);
+        return ok;
+      }
+
+      function buildAgreementText(){
+        const dash = "-".repeat(60);
+        const now = new Date();
+        const generated = now.toLocaleString('en-GB', { dateStyle: 'long', timeStyle: 'short' });
+
+        const gp = gpDetails.value.trim() ? gpDetails.value.trim() : "[Not provided]";
+        const mob = mobile.value.trim();
+        const em = email.value.trim();
+
+        const cur = (currency.value || "").trim().toUpperCase();
+        const freq = (frequency.value || "").trim(); // "weekly" or "monthly"
+        const amt = normalizeNumberOnly(paymentAmount.value);
+
+        const fn = fullName.value.trim();
+        const sig = signatureName.value.trim();
+
+        return [
+          "Online Counselling Agreement",
+          dash,
+          "About me:",
+          "My name is James French.",
+          "I am an Accredited Counsellor with the British Association for Counselling and Psychotherapy (BACP).",
+          "I conduct my counselling practice within the BACP ‘Ethical Framework for Counsellors’, and also the BACP Guidelines for Online Counselling and Psychotherapy.",
+          "Information relating to both of these documents can be found at www.bacp.co.uk.",
+          "",
+          "What is online counselling?",
+          "Online counselling provides an opportunity to explore a personal difficulty in a confidential and supportive environment.",
+          "This may include expressing feelings that are painful, and which many of us experience at certain times in our lives.",
+          "When this happens it can be difficult to stay positive and cope with everyday life.",
+          "Online counselling can provide you with the opportunity to access counselling support at a time and in a place which is convenient to you,",
+          "and be supported in trying to find a positive way forward with personal issues or concerns.",
+          "",
+          "What sort of issues can I contact you about?",
+          "Online counselling may be able to help with a wide range of issues, including abuse, anxiety, stress, depression, eating difficulties, loneliness, relationship problems, bereavement, depression, self-esteem, sexual orientation, sexual abuse, discrimination, and many more.",
+          "Not all types of issues can be resolved through online counselling and I will advise you if I consider that face-to-face counselling or some other form of support might be more appropriate to your personal needs and presenting issues.",
+          "",
+          "Age restriction:",
+          "I am not able to provide online counselling to any person who is under the age of 18.",
+          "If this applies I can help with information on other agencies providing face-to-face counselling services or online work which is specifically directed to a younger age group.",
+          "",
+          "Confidentiality and Security",
+          "I am legally bound to make disclosure to the police authorities if a client reveals that they are at serious risk of causing harm to others.",
+          "In addition, if at any point during the counselling you were in need of emergency support, I may ask for your consent to contact your GP.",
+          "For information on BetterHelp’s confidentiality policy, please refer to the BetterHelp website.",
+          "",
+          "Guidelines for emergency contact",
+          "Online counselling cannot provide an emergency service for clients.",
+          "In the event of an emergency arising whilst you are engaged in online work, I will discuss with you the appropriate support that you could access during this period.",
+          "If you found yourself in a major crisis and were considering serious self harm it would be vital to get immediate help.",
+          "This could include contacting your GP, or your nearest accident and emergency service (A & E).",
+          "You could also call the Samaritans on 116 123.",
+          "",
+          "Governing law",
+          "This agreement shall be construed and governed in all respects in accordance with the laws of England and Wales, and any dispute or differences in relation to this agreement shall be subject to the exclusive jurisdiction of the English Courts.",
+          "",
+          dash,
+          "Client information",
+          dash,
+          `Full name: ${fn}`,
+          `GP’s name and address: ${gp}`,
+          `Phone number: ${mob}`,
+          `Email address: ${em}`,
+          `Currency: ${cur}`,
+          `${amt}`,
+          `Payment frequency: ${freq}`,
+          "",
+          "Agreement",
+          "Please ‘sign electronically’ here with your name if you both agree to working to the points within this agreement:",
+          `Electronic signature (typed name): ${sig}`,
+          "",
+          `Generated (client-side): ${generated}`,
+          dash
+        ].join("\n");
+      }
+
+      function updatePreview(){
+        preview.textContent = buildAgreementText();
+      }
+
+      function updateTopUI(){
+        progressLabel.textContent = `Page ${current} of ${totalPages}`;
+        progressShort.textContent = titles[current] || "";
+        pageTitle.textContent = titles[current] || "";
+        pageHint.textContent = current === 7
+          ? "Press Copy to place the completed agreement on your clipboard. Then paste it back to your counsellor manually."
+          : "Confirm you’ve read this page to continue.";
+
+        const pct = Math.round((current-1) / (totalPages-1) * 100);
+        barFill.style.width = pct + "%";
+      }
+
+      function showPage(n){
+        current = Math.max(1, Math.min(totalPages, n));
+        pages.forEach(p => p.classList.toggle('active', Number(p.dataset.page) === current));
+
+        backBtn.disabled = (current === 1);
+
+        // Switch Next vs Copy button on final page
+        const onFinal = current === 7;
+        nextBtn.style.display = onFinal ? "none" : "inline-flex";
+        copyBtn.style.display = onFinal ? "inline-flex" : "none";
+
+        updateTopUI();
+        updatePreview();
+        updateButtons();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      }
+
+      function updateButtons(){
+        const pageConfirmed = confirmations[current]?.checked === true;
+
+        // Page-specific readiness
+        if(current === 6){
+          const ok = updateDetailsStatus();
+          navHelp.textContent = pageConfirmed
+            ? (ok ? "Looks good. Continue when you’re ready." : "Please complete the required fields to continue.")
+            : "Tick the checkbox to confirm you’ve read and completed this page.";
+          nextBtn.disabled = !(pageConfirmed && ok);
+          return;
+        }
+
+        if(current === 7){
+          const okAll = allReadUpTo(7) && detailsReady();
+          copyBtn.disabled = !okAll;
+
+          if(okAll){
+            copyMsg.textContent = "Ready to copy the completed agreement. After copying, paste it into an email/message and send it back to your counsellor.";
+          } else {
+            const missing = [];
+            for(let i=1;i<=7;i++){
+              if(!confirmations[i]?.checked) missing.push(`page ${i}`);
+            }
+            if(!detailsReady()) missing.push("required details");
+            copyMsg.textContent = "Please complete: " + (missing.length ? missing.join(", ") : "requirements") + ".";
+          }
+          setBadge(copyBadge, okAll);
+          navHelp.textContent = "Press Copy to complete, then paste and send it back to your counsellor manually.";
+          return;
+        }
+
+        // Regular pages 1–5
+        navHelp.textContent = pageConfirmed
+          ? "Continue when you’re ready."
+          : "Tick the checkbox to confirm you’ve read this page.";
+        nextBtn.disabled = !pageConfirmed;
+      }
+
+      async function copyTextToClipboard(text){
+        try{
+          await navigator.clipboard.writeText(text);
+          return true;
+        } catch (e){
+          try{
+            const ta = document.createElement('textarea');
+            ta.value = text;
+            ta.style.position = 'fixed';
+            ta.style.left = '-9999px';
+            ta.style.top = '0';
+            document.body.appendChild(ta);
+            ta.focus();
+            ta.select();
+            const ok = document.execCommand('copy');
+            document.body.removeChild(ta);
+            return ok;
+          } catch (e2){
+            return false;
+          }
+        }
+      }
+
+      function showToast(msg){
+        toast.textContent = msg;
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 1600);
+      }
+
+      // Event wiring
+      backBtn.addEventListener('click', () => showPage(current - 1));
+      nextBtn.addEventListener('click', () => showPage(current + 1));
+
+      Object.values(confirmations).forEach(cb => cb?.addEventListener('change', updateButtons));
+
+      [fullName, signatureName, gpDetails, mobile, email, currency, frequency, paymentAmount].forEach(el => {
+        el.addEventListener('input', () => {
+          updatePreview();
+          updateButtons();
+        });
+        el.addEventListener('blur', updateButtons);
+      });
+
+      copyBtn.addEventListener('click', async () => {
+        const okAll = allReadUpTo(7) && detailsReady();
+        if(!okAll) return;
+
+        const text = buildAgreementText();
+        const ok = await copyTextToClipboard(text);
+
+        if(ok){
+          showToast("Copied to clipboard ✅");
+          copyBtn.textContent = "Copied ✓";
+          copyBtn.disabled = true;
+          navHelp.textContent = "Done. Now paste the agreement into an email/message and send it back to your counsellor manually (nothing is sent automatically).";
+        } else {
+          showToast("Copy failed — please try again");
+        }
+      });
+
+      // Initial UI
+      updateTopUI();
+      updatePreview();
+      updateButtons();
+    })();
+  </script>
+</body>
+</html>
